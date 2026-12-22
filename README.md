@@ -2,7 +2,7 @@
 
 Real-time transaction anomaly detection service for digital banking operations. Flags unusual member activity (velocity spikes, geo-impossible transitions, amount outliers) and routes alerts to operations teams.
 
-[![CI](https://github.com/abhiram-120/bitcoin-anamoly-project/actions/workflows/ci.yml/badge.svg)](https://github.com/abhiram-120/bitcoin-anamoly-project/actions/workflows/ci.yml)
+[![CI](https://github.com/abhiram-120/transaction-anomaly-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/abhiram-120/transaction-anomaly-detector/actions/workflows/ci.yml)
 
 ## Overview
 
@@ -41,8 +41,8 @@ POST /transaction
 Requirements: Docker and Docker Compose.
 
 ```bash
-git clone https://github.com/abhiram-120/bitcoin-anamoly-project.git
-cd bitcoin-anamoly-project
+git clone https://github.com/abhiram-120/transaction-anomaly-detector.git
+cd transaction-anomaly-detector
 cp .env.example .env
 docker compose up --build
 ```
